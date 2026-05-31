@@ -2,16 +2,23 @@ namespace TaskTracker;
 
 public class TaskManager
 {
+    private const int PercentMultiplier = 100;
+
     private readonly List<TaskItem> tasks = new();
 
     public IReadOnlyList<TaskItem> Tasks => tasks;
 
     public TaskItem AddTask(string title)
     {
+        if (string.IsNullOrWhiteSpace(title))
+        {
+            throw new ArgumentException("Task title cannot be empty.", nameof(title));
+        }
+
         var task = new TaskItem
         {
-            Id = tasks.Count + 1,
-            Title = title,
+            Id = GetNextId(),
+            Title = title.Trim(),
             IsDone = false
         };
 
@@ -23,8 +30,12 @@ public class TaskManager
     {
         var task = tasks.FirstOrDefault(t => t.Id == id);
 
-        task.IsDone = true;
+        if (task == null)
+        {
+            return false;
+        }
 
+        task.IsDone = true;
         return true;
     }
 
@@ -37,6 +48,16 @@ public class TaskManager
 
         var doneCount = tasks.Count(t => t.IsDone);
 
-        return doneCount * 100 / tasks.Count;
+        return doneCount * PercentMultiplier / tasks.Count;
+    }
+
+    private int GetNextId()
+    {
+        if (tasks.Count == 0)
+        {
+            return 1;
+        }
+
+        return tasks.Max(t => t.Id) + 1;
     }
 }

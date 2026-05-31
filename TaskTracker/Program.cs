@@ -25,12 +25,24 @@ while (true)
         Console.Write("Enter task title: ");
         var title = Console.ReadLine();
 
-        manager.AddTask(title ?? string.Empty);
-
-        Console.WriteLine("Task added.");
+        try
+        {
+            manager.AddTask(title ?? string.Empty);
+            Console.WriteLine("Task added.");
+        }
+        catch (ArgumentException ex)
+        {
+            Console.WriteLine(ex.Message);
+        }
     }
     else if (input == "2")
     {
+        if (manager.Tasks.Count == 0)
+        {
+            Console.WriteLine("Task list is empty.");
+            continue;
+        }
+
         foreach (var task in manager.Tasks)
         {
             var status = task.IsDone ? "Done" : "Not done";
@@ -44,8 +56,11 @@ while (true)
 
         if (int.TryParse(idText, out var id))
         {
-            manager.MarkDone(id);
-            Console.WriteLine("Task marked as done.");
+            var isMarked = manager.MarkDone(id);
+
+            Console.WriteLine(isMarked
+                ? "Task marked as done."
+                : "Task not found.");
         }
         else
         {
