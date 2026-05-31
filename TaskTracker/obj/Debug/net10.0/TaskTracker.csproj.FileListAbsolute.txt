@@ -1,0 +1,15 @@
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\bin\Debug\net10.0\TaskTracker.exe
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\bin\Debug\net10.0\TaskTracker.deps.json
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\bin\Debug\net10.0\TaskTracker.runtimeconfig.json
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\bin\Debug\net10.0\TaskTracker.dll
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\bin\Debug\net10.0\TaskTracker.pdb
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.AssemblyInfoInputs.cache
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.AssemblyInfo.cs
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.csproj.CoreCompileInputs.cache
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.sourcelink.json
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.dll
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\refint\TaskTracker.dll
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.pdb
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\TaskTracker.genruntimeconfig.cache
+D:\Downloads\TaskTrackerReviewProject\TaskTracker\obj\Debug\net10.0\ref\TaskTracker.dll
